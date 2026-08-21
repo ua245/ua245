@@ -2,8 +2,6 @@
 
 <h1>U___R</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=8B8B8B&center=true&vCenter=true&width=480&lines=Building+things+with+data%2C+code%2C+and+a+bit+of+stubbornness;print(%22hello%2C+world%22)+never+gets+old;compiling...+please+wait" />
-
 <em style="color:#8B8B8B">"The future lies in harnessing data to drive innovation and solve global challenges — I'm eager to be part of that."</em>
 
 <br/>
