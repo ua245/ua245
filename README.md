@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./fastfetch.svg" alt="ua245@dev — fastfetch" width="960" />
+  <img src="./pond.svg" alt="U_A ASCII pond" width="860" />
 </p>
